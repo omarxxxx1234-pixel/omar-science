@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>Omar Science | أنواع التفاعلات الكيميائية</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--cyan:#e8f5ff;--ink:#172536;--muted:#617286;--bg:#f4f7fb;--green:#16845b;--gold:#f3b63f;--line:#dce5ef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+header{background:linear-gradient(125deg,#102b46,#1769aa);color:white;padding:28px 18px 34px}
+.wrap{max-width:980px;margin:auto;padding:0 16px}.brand{font-size:13px;letter-spacing:2px;color:#c6e6ff;font-weight:bold}.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.35;margin:8px 0}.hero p{color:#e4f2ff;margin:6px 0}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff40;border-radius:99px;padding:4px 12px;font-size:13px}
+nav{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}nav a{color:white;text-decoration:none;border:1px solid #ffffff55;padding:7px 13px;border-radius:10px;font-size:14px}
+main{padding:22px 0 55px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:20px;margin:16px 0;box-shadow:0 5px 18px #102b4608}
+h2{color:var(--navy);font-size:23px;margin:0 0 12px}h3{color:#175b91;margin:16px 0 7px;font-size:18px}.lead{font-size:17px}.note{background:#fff8e8;border-right:4px solid var(--gold);padding:12px 14px;border-radius:10px}.bluebox{background:var(--cyan);border:1px solid #cfe7fb;padding:14px;border-radius:12px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.type{border:1px solid var(--line);border-radius:13px;padding:14px;background:#fff}.type .symbol{font-size:24px;color:var(--blue);font-weight:bold;direction:ltr;text-align:center;background:#f0f7ff;padding:10px;border-radius:10px;margin-bottom:8px}
+.diagram{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:12px 0;direction:ltr}.atom{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#e4a34b;color:#172536;font-weight:bold}.atom.b{background:#63b6df}.atom.c{background:#86c99c}.arrow{font-size:26px;color:var(--blue);font-weight:bold}
+table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid var(--line);padding:9px;text-align:center}th{background:#edf5fc;color:var(--navy)}
+ul{padding-right:22px}.muted{color:var(--muted);font-size:14px}.formula{direction:ltr;text-align:center;font-family:Arial,sans-serif;font-size:18px;font-weight:bold;background:#f4f8fc;border-radius:10px;padding:10px;margin:9px 0;overflow-wrap:anywhere}
+button{border:0;border-radius:10px;padding:11px 17px;background:var(--blue);color:white;font-size:15px;font-weight:bold;cursor:pointer}button.secondary{background:#e8eef5;color:var(--navy)}button:disabled{opacity:.5;cursor:not-allowed}
+.question{border:1px solid var(--line);border-radius:13px;padding:15px;margin:13px 0}.question p{font-weight:bold;margin:0 0 9px}.option{display:block;padding:7px 10px;border-radius:8px;margin:5px 0;background:#f7f9fc;cursor:pointer}.option:hover{background:#eaf4ff}.option input{margin-left:8px}.feedback{font-size:14px;margin-top:7px;font-weight:bold}.correct{color:var(--green)}.wrong{color:#bd3e36}
+#result{display:none;background:#eaf7f0;border:1px solid #b9e3cb;padding:16px;border-radius:12px;margin-top:15px}.progress{height:9px;background:#e8edf3;border-radius:9px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;width:0;background:var(--green);transition:width .2s}
+footer{text-align:center;color:var(--muted);padding:25px;font-size:13px}
+@media(max-width:560px){.card{padding:15px}.hero{padding-top:6px}nav a{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap hero">
+<div class="brand">OMAR SCIENCE</div>
+<h1>أنواع التفاعلات الكيميائية</h1>
+<p>شرح مبسّط بالرسومات والأمثلة + امتحان تفاعلي من 30 سؤالًا</p>
+<span class="tag">علوم الصف الثالث الإعدادي · الفصل الدراسي الأول 2026/2027</span>
+<nav><a href="#lesson">ابدأ الشرح</a><a href="#summary">ملخص سريع</a><a href="#exam">امتحان 30 سؤالًا</a></nav>
+</div></header>
+<main class="wrap">
+<section class="card" id="lesson">
+<h2>قبل ما نبدأ: ما التفاعل الكيميائي؟</h2>
+<p class="lead">هو عملية يُعاد فيها ترتيب الذرات؛ فتنكسر روابط في المواد المتفاعلة وتتكوّن روابط جديدة، وينتج عن ذلك مواد جديدة لها خواص مختلفة.</p>
+<div class="bluebox"><b>مثال من الحياة:</b> صدأ الحديد، واحتراق الوقود، وتفاعل الخل مع بعض المواد أمثلة على تغيرات كيميائية.</div>
+<h3>كيف نعرف أن تفاعلًا كيميائيًا حدث؟</h3>
+<ul><li>تغيّر اللون أو الرائحة.</li><li>تصاعد غاز أو ظهور فقاعات.</li><li>تكوّن راسب: مادة صلبة لا تذوب وتظهر داخل المحلول.</li><li>انبعاث حرارة أو ضوء.</li></ul>
+<p class="muted">قد تكون بعض العلامات وحدها غير كافية للحكم؛ الأفضل جمع أكثر من دليل وفهم المواد الناتجة.</p>
+</section>
+
+<section class="card">
+<h2>خريطة أنواع التفاعلات</h2>
+<div class="grid">
+<div class="type"><b>1) الاتحاد المباشر</b><div class="symbol">A + B → AB</div><p>مادتان أو أكثر تتحدان لتكوين مركب واحد.</p></div>
+<div class="type"><b>2) الانحلال</b><div class="symbol">AB → A + B</div><p>مركب واحد يتفكك إلى مواد أبسط بفعل طاقة مثل الحرارة أو الضوء.</p></div>
+<div class="type"><b>3) الإحلال البسيط</b><div class="symbol">A + BC → AC + B</div><p>عنصر أنشط يحل محل عنصر أقل نشاطًا في مركبه.</p></div>
+<div class="type"><b>4) الإحلال المزدوج</b><div class="symbol">AB + CD → AD + CB</div><p>مركبان يتبادلان الأيونات أو الشقوق، فتتكون مادتان جديدتان.</p></div>
+</div>
+</section>
+
+<section class="card">
+<h2>أولًا: تفاعلات الاتحاد المباشر</h2>
+<p>تتحد مادتان أو أكثر لتكوين ناتج واحد. تخيّل كرتين منفصلتين اتصلتا لتصبحا وحدة واحدة:</p>
+<div class="diagram"><span class="atom">A</span><b>+</b><span class="atom b">B</span><span class="arrow">→</span><span class="atom">A</span><span class="atom b">B</span></div>
+<div class="formula">2Mg + O₂ → 2MgO</div>
+<p>يتحد الماغنسيوم مع الأكسجين مكوّنًا أكسيد الماغنسيوم. ويُعد اتحاد الفلز مع الأكسجين مثالًا واضحًا على الاتحاد المباشر.</p>
+<div class="note"><b>افتكر:</b> غالبًا نلاحظ مادة ناتجة واحدة في صورة مركب، وتكون المواد المتفاعلة أكثر من مادة.</div>
+</section>
+
+<section class="card">
+<h2>ثانيًا: تفاعلات الانحلال</h2>
+<p>عكس الاتحاد تقريبًا: مركب واحد يتفكك إلى مادتين أو أكثر أبسط، ويحتاج غالبًا إلى طاقة.</p>
+<div class="diagram"><span class="atom">A</span><span class="atom b">B</span><span class="arrow">→</span><span class="atom">A</span><b>+</b><span class="atom b">B</span></div>
+<div class="formula">CaCO₃  —(حرارة)→  CaO + CO₂</div>
+<p>عند تسخين كربونات الكالسيوم تتحلل إلى أكسيد الكالسيوم وثاني أكسيد الكربون.</p>
+<div class="bluebox"><b>تمييز سريع:</b> لو بدأت المعادلة بمركب واحد وانتهت بأكثر من ناتج، فغالبًا هو انحلال.</div>
+</section>
+
+<section class="card">
+<h2>ثالثًا: تفاعلات الإحلال البسيط</h2>
+<p>عنصر أكثر نشاطًا يزيح عنصرًا أقل نشاطًا من مركبه. لا يحدث الإحلال لمجرد وجود عنصر؛ يجب أن يكون العنصر الحر أنشط من العنصر الذي سيحل محله.</p>
+<div class="diagram"><span class="atom">A</span><b>+</b><span class="atom b">B</span><span class="atom c">C</span><span class="arrow">→</span><span class="atom">A</span><span class="atom c">C</span><b>+</b><span class="atom b">B</span></div>
+<div class="formula">Zn + CuSO₄ → ZnSO₄ + Cu</div>
+<p>الخارصين أنشط من النحاس؛ لذلك يحل محله في محلول كبريتات النحاس. ومن دلائل التفاعل تغيّر لون المحلول وظهور النحاس.</p>
+<h3>متسلسلة النشاط الكيميائي</h3>
+<p>هي ترتيب الفلزات تنازليًا حسب درجة نشاطها الكيميائي. كلما اتجهنا لأعلى في المتسلسلة زاد النشاط.</p>
+<table><tr><th>أعلى نشاطًا</th><th>ثم</th><th>أقل نشاطًا</th></tr>
+<tr><td>البوتاسيوم K</td><td>الصوديوم Na</td><td>الماغنسيوم Mg</td></tr>
+<tr><td>الألومنيوم Al</td><td>الخارصين Zn</td><td>الحديد Fe</td></tr>
+<tr><td>القصدير Sn</td><td>الرصاص Pb</td><td>الهيدروجين H</td></tr>
+<tr><td>النحاس Cu</td><td>الزئبق Hg</td><td>الفضة Ag ثم الذهب Au</td></tr></table>
+<div class="note"><b>قاعدة مهمة:</b> الفلز الذي يسبق الهيدروجين في المتسلسلة يمكنه إحلاله من الأحماض المخففة، أما الفلز الذي يلي الهيدروجين فلا يزيحه منها.</div>
+<p>تختلف الفلزات في تفاعلها مع الماء: بعض الفلزات شديدة النشاط تتفاعل معه بسرعة، بينما فلزات أخرى تحتاج ظروفًا مختلفة أو لا تتفاعل معه بسهولة.</p>
+</section>
+
+<section class="card">
+<h2>رابعًا: تفاعلات الإحلال المزدوج</h2>
+<p>يحدث تبادل بين الأيونات في مركبين، فيتكوّن مركبان جديدان.</p>
+<div class="diagram"><span class="atom">A</span><span class="atom b">B</span><b>+</b><span class="atom c">C</span><span class="atom">D</span><span class="arrow">→</span><span class="atom">A</span><span class="atom">D</span><b>+</b><span class="atom c">C</span><span class="atom b">B</span></div>
+<h3>أ) التعادل: حمض + قلوي</h3>
+<div class="formula">HCl + NaOH → NaCl + H₂O</div>
+<p>ينتج ملح وماء. ودليل اليونيفرسال يساعد على معرفة طبيعة المحلول: الحمضي يميل للأحمر/البرتقالي، والمتعادل أخضر، والقلوي أزرق/بنفسجي.</p>
+<h3>ب) تفاعل حمض مع كربونات</h3>
+<div class="formula">Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂↑</div>
+<p>ينطلق غاز ثاني أكسيد الكربون، ويمكن الاستدلال عليه بتعكير ماء الجير الرائق.</p>
+<h3>ج) تفاعلات الترسيب</h3>
+<div class="formula">AgNO₃ + NaCl → NaNO₃ + AgCl↓</div>
+<p>يتكون راسب أبيض من كلوريد الفضة؛ لأنه لا يذوب في الماء.</p>
+</section>
+
+<section class="card">
+<h2>خامسًا: الأكسدة والاختزال</h2>
+<p>عمليتان متلازمتان؛ أي تحدث الأكسدة والاختزال معًا في التفاعل نفسه.</p>
+<div class="grid">
+<div class="type"><b>الأكسدة</b><div class="symbol">فقد إلكترونات</div><p>الذرة أو الأيون يفقد إلكترونًا أو أكثر.</p></div>
+<div class="type"><b>الاختزال</b><div class="symbol">اكتساب إلكترونات</div><p>الذرة أو الأيون يكتسب إلكترونًا أو أكثر.</p></div>
+</div>
+<div class="formula">Zn → Zn²⁺ + 2e⁻</div>
+<p>الخارصين فقد إلكترونين؛ إذن تأكسد، ويُسمى العامل المختزل.</p>
+<div class="formula">Cu²⁺ + 2e⁻ → Cu</div>
+<p>أيون النحاس اكتسب إلكترونين؛ إذن اختُزل، وتكون المادة التي تكتسب الإلكترونات هي العامل المؤكسد.</p>
+<div class="note"><b>مفتاح الحفظ:</b> أكسدة = فقد، اختزال = اكتساب. والعامل المختزل يفقد إلكترونات، والعامل المؤكسد يكتسبها.</div>
+</section>
+
+<section class="card" id="summary">
+<h2>ملخص ليلة الامتحان</h2>
+<table><tr><th>النوع</th><th>الشكل العام</th><th>علامة تمييزه</th></tr>
+<tr><td>الاتحاد</td><td dir="ltr">A + B → AB</td><td>عدة متفاعلات وناتج مركب واحد</td></tr>
+<tr><td>الانحلال</td><td dir="ltr">AB → A + B</td><td>مركب يتفكك</td></tr>
+<tr><td>الإحلال البسيط</td><td dir="ltr">A + BC → AC + B</td><td>عنصر يحل محل آخر</td></tr>
+<tr><td>الإحلال المزدوج</td><td dir="ltr">AB + CD → AD + CB</td><td>تبادل الأيونات</td></tr>
+</table>
+<ul><li>الفلز الأنشط يستطيع إحلال الفلز الأقل نشاطًا من محلول ملحه.</li><li>الفلزات التي تسبق الهيدروجين في المتسلسلة تحل محله في الأحماض المخففة.</li><li>التعادل: حمض + قلوي ← ملح + ماء.</li><li>الراسب مادة صلبة غير ذائبة تتكون في المحلول.</li><li>الأكسدة فقد إلكترونات، والاختزال اكتساب إلكترونات.</li></ul>
+</section>
+
+<section class="card" id="exam">
+<h2>امتحان شامل – 30 سؤالًا</h2>
+<p>اختر إجابة واحدة لكل سؤال، ثم اضغط «صحّح الامتحان» لمعرفة درجتك ومراجعة الإجابات.</p>
+<div class="progress"><span id="bar"></span></div><p class="muted" id="counter">تمت الإجابة عن 0 من 30</p>
+<form id="quiz"></form>
+<button type="button" onclick="grade()">صحّح الامتحان</button>
+<button type="button" class="secondary" onclick="resetQuiz()">إعادة الامتحان</button>
+<div id="result"></div>
+</section>
+</main>
+<footer>Omar Science · محتوى تعليمي مبسط للمراجعة · ليس بديلًا عن كتاب المدرسة</footer>
+<script>
+const questions=[
+["ما المقصود بالتفاعل الكيميائي؟",["تغير في شكل المادة فقط","إعادة ترتيب الذرات وتكوين مواد جديدة","تغير في حالة المادة فقط","تقطيع المادة إلى أجزاء"],1,"التفاعل الكيميائي ينتج مواد جديدة بترتيب جديد للذرات."],
+["أي مما يلي يعد دليلًا محتملًا على حدوث تفاعل كيميائي؟",["تغير اللون","تغير مكان الكأس","تقسيم الورقة","تغير شكل الوعاء"],0,"تغير اللون من دلائل حدوث تفاعل كيميائي."],
+["ما الشكل العام لتفاعل الاتحاد المباشر؟",["AB → A + B","A + BC → AC + B","A + B → AB","AB + CD → AD + CB"],2,"الاتحاد يجمع مادتين أو أكثر في ناتج واحد."],
+["احتراق الماغنسيوم وتكوين أكسيد الماغنسيوم مثال على:",["الاتحاد المباشر","الانحلال","الإحلال المزدوج","التعادل"],0,"يتحد الماغنسيوم مع الأكسجين لتكوين مركب واحد."],
+["ما الشكل العام لتفاعل الانحلال؟",["A + B → AB","AB → A + B","A + BC → AC + B","AB + CD → AD + CB"],1,"الانحلال هو تفكك مركب إلى مواد أبسط."],
+["عند تسخين كربونات الكالسيوم ينتج:",["كالسيوم وأكسجين","أكسيد كالسيوم وثاني أكسيد الكربون","كلوريد كالسيوم وماء","هيدروجين وأكسجين"],1,"CaCO₃ بالحرارة يعطي CaO وCO₂."],
+["أي نوع من التفاعلات يحتاج غالبًا إلى طاقة لتفكيك المركب؟",["الاتحاد","الانحلال","الإحلال البسيط","التعادل"],1,"قد تتم عملية الانحلال بالحرارة أو الضوء."],
+["ما المقصود بالإحلال البسيط؟",["تبادل الأيونات بين مركبين","اتحاد مادتين","عنصر يحل محل عنصر آخر في مركب","تفكك مركب"],2,"عنصر أنشط يحل محل عنصر أقل نشاطًا."],
+["في التفاعل Zn + CuSO₄ → ZnSO₄ + Cu، الفلز الذي حل محل النحاس هو:",["الحديد","الخارصين","الفضة","الذهب"],1,"الخارصين أكثر نشاطًا من النحاس."],
+["أي الفلزات الآتية أكثر نشاطًا؟",["النحاس","الفضة","الماغنسيوم","الذهب"],2,"الماغنسيوم يسبق النحاس والفضة والذهب في المتسلسلة."],
+["أي الفلزات التالية يقع بعد الهيدروجين في المتسلسلة؟",["الحديد","الخارصين","النحاس","الماغنسيوم"],2,"النحاس يلي الهيدروجين."],
+["الفلزات التي تسبق الهيدروجين في متسلسلة النشاط يمكنها:",["إحلاله من الأحماض المخففة","عدم التفاعل مطلقًا","إحلال الذهب من الماء","منع تكوّن الأملاح"],0,"الفلزات الأعلى من الهيدروجين تستطيع إزاحته من الحمض المخفف."],
+["لماذا لا تحل الفضة محل الهيدروجين من حمض الهيدروكلوريك المخفف؟",["لأنها أعلى من الهيدروجين نشاطًا","لأنها أقل نشاطًا من الهيدروجين","لأنها غاز","لأن الحمض لا يحتوي على هيدروجين"],1,"الفضة تقع بعد الهيدروجين في المتسلسلة."],
+["ما الشكل العام للإحلال المزدوج؟",["A + B → AB","AB → A + B","A + BC → AC + B","AB + CD → AD + CB"],3,"فيه يحدث تبادل للأيونات بين مركبين."],
+["ناتج تفاعل حمض مع قلوي غالبًا:",["ملح وماء","فلز وأكسجين","غاز هيدروجين فقط","مركب واحد فقط"],0,"هذا هو تفاعل التعادل."],
+["أي المعادلات تمثل التعادل؟",["Zn + CuSO₄ → ZnSO₄ + Cu","HCl + NaOH → NaCl + H₂O","CaCO₃ → CaO + CO₂","2Mg + O₂ → 2MgO"],1,"حمض الهيدروكلوريك مع هيدروكسيد الصوديوم ينتج ملحًا وماء."],
+["ما لون دليل اليونيفرسال قرب نقطة التعادل؟",["أحمر","أخضر","أزرق داكن","برتقالي"],1,"اللون الأخضر يدل على الوسط المتعادل."],
+["عند تفاعل حمض الهيدروكلوريك مع كربونات الصوديوم يتصاعد:",["الأكسجين","الهيدروجين","ثاني أكسيد الكربون","النيتروجين"],2,"ينتج غاز CO₂."],
+["ما الدليل على تكون راسب في تفاعل نترات الفضة مع كلوريد الصوديوم؟",["ظهور راسب أبيض","اختفاء الكأس","تكوّن لهب","تجمد المحلول"],0,"يتكون راسب أبيض من كلوريد الفضة."],
+["لماذا يسمى AgCl راسبًا؟",["لأنه يذوب تمامًا","لأنه غاز","لأنه مادة صلبة غير ذائبة في الماء","لأنه عنصر فلزي"],2,"الراسب مادة صلبة لا تذوب في المحلول."],
+["ما المقصود بالأكسدة وفق مفهوم الإلكترونات؟",["اكتساب إلكترونات","فقد إلكترونات","اكتساب نيوترونات","فقد بروتونات"],1,"الأكسدة تعني فقد إلكترونات."],
+["ما المقصود بالاختزال؟",["فقد إلكترونات","اكتساب إلكترونات","زيادة الحجم","تغير اللون فقط"],1,"الاختزال يعني اكتساب إلكترونات."],
+["في المعادلة Zn → Zn²⁺ + 2e⁻، الخارصين:",["اختُزل","تأكسد","لم يتغير","ترسب فقط"],1,"الخارصين فقد إلكترونين، إذن تأكسد."],
+["في المعادلة Cu²⁺ + 2e⁻ → Cu، أيون النحاس:",["تأكسد","اختُزل","احترق","انحل"],1,"أيون النحاس اكتسب إلكترونين، إذن اختُزل."],
+["العامل المختزل هو المادة التي:",["تكتسب إلكترونات","تفقد إلكترونات","لا تشارك في التفاعل","تمنع التفاعل"],1,"العامل المختزل يفقد إلكترونات ويُسبب اختزال مادة أخرى."],
+["العامل المؤكسد هو المادة التي:",["تكتسب إلكترونات","تفقد إلكترونات","تتحول إلى راسب دائمًا","لا تتفاعل"],0,"العامل المؤكسد يكتسب إلكترونات."],
+["أي العبارات صحيحة عن الأكسدة والاختزال؟",["تحدث كل واحدة منفردة دائمًا","تحدثان معًا في تفاعل الأكسدة والاختزال","لهما المعنى نفسه","لا تتضمنان إلكترونات"],1,"العمليتان متلازمتان."],
+["أي مما يلي تفاعل إحلال بسيط؟",["NaOH + HCl → NaCl + H₂O","Zn + CuSO₄ → ZnSO₄ + Cu","CaCO₃ → CaO + CO₂","2Mg + O₂ → 2MgO"],1,"الخارصين يحل محل النحاس."],
+["أي مما يلي تفاعل إحلال مزدوج؟",["AgNO₃ + NaCl → NaNO₃ + AgCl","Mg + 2HCl → MgCl₂ + H₂","2Mg + O₂ → 2MgO","2HgO → 2Hg + O₂"],0,"تتبادل الأيونات بين نترات الفضة وكلوريد الصوديوم."],
+["إذا زادت سرعة تصاعد الفقاعات عند تفاعل فلز مع حمض مخفف، فهذا يدل غالبًا على:",["زيادة نشاط الفلز مقارنة بفلز آخر في نفس الظروف","أن الفلز أقل نشاطًا دائمًا","عدم حدوث تفاعل","أن الغاز سائل"],0,"عند مقارنة كميات وظروف متساوية، زيادة سرعة التفاعل تدل على نشاط أكبر."]
+];
+const form=document.getElementById('quiz');
+questions.forEach((q,i)=>{let d=document.createElement('div');d.className='question';d.id='q'+i;let p=document.createElement('p');p.textContent=(i+1)+'. '+q[0];d.appendChild(p);q[1].forEach((o,j)=>{let l=document.createElement('label');l.className='option';let inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=j;inp.addEventListener('change',updateProgress);l.appendChild(inp);l.append(' '+o);d.appendChild(l)});form.appendChild(d)});
+function updateProgress(){let n=questions.filter((q,i)=>form.querySelector('input[name="q'+i+'"]:checked')).length;document.getElementById('counter').textContent=`تمت الإجابة عن ${n} من 30`;document.getElementById('bar').style.width=(n/30*100)+'%'}
+function grade(){let score=0;questions.forEach((q,i)=>{let chosen=form.querySelector('input[name="q'+i+'"]:checked');let d=document.getElementById('q'+i);let old=d.querySelector('.feedback');if(old)old.remove();let fb=document.createElement('div');fb.className='feedback';if(chosen&&Number(chosen.value)===q[2]){score++;fb.classList.add('correct');fb.textContent='✓ إجابة صحيحة. '+q[3]}else{fb.classList.add('wrong');fb.textContent='✗ الإجابة الصحيحة: '+q[1][q[2]]+'. '+q[3]}d.appendChild(fb)});let r=document.getElementById('result');r.style.display='block';r.innerHTML=`<h3>نتيجتك: ${score} من 30</h3><p>${score>=27?'ممتاز جدًا! فهمك قوي.':score>=21?'جيد جدًا، راجع النقاط التي أخطأت فيها.':score>=15?'بداية جيدة؛ ارجع للملخص ثم أعد الاختبار.':'راجع الشرح بهدوء وحاول مرة أخرى.'}</p>`;r.scrollIntoView({behavior:'smooth',block:'center'})}
+function resetQuiz(){form.reset();document.querySelectorAll('.feedback').forEach(x=>x.remove());document.getElementById('result').style.display='none';updateProgress();window.scrollTo({top:document.getElementById('exam').offsetTop-10,behavior:'smooth'})}
+</script>
+</body></html>
